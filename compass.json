@@ -2,16 +2,12 @@
   "start": "2026-11-22",
   "end": "2026-12-21",
   "days": 2,
-  "total": 51,
-  "detailed": 45,
+  "total": 28,
+  "detailed": 25,
   "sources": [
     [
       "linkedin",
       27
-    ],
-    [
-      "lever",
-      23
     ],
     [
       "trademe",
@@ -19,10 +15,6 @@
     ]
   ],
   "companies": [
-    [
-      "Foodstuffs North Island Limited",
-      24
-    ],
     [
       "Global Wave Group",
       3
@@ -38,15 +30,15 @@
     [
       "Rocket Lab",
       2
+    ],
+    [
+      "Les Mills International",
+      2
     ]
   ],
   "skills": [
     [
       "SQL",
-      11
-    ],
-    [
-      "Python",
       10
     ],
     [
@@ -54,11 +46,11 @@
       8
     ],
     [
-      "AWS",
-      7
+      "Python",
+      8
     ],
     [
-      "Power BI",
+      "AWS",
       7
     ],
     [
@@ -72,6 +64,10 @@
     [
       ".NET",
       5
+    ],
+    [
+      "Azure",
+      4
     ]
   ],
   "partial": true,
@@ -82,7 +78,7 @@
     ],
     [
       "2026-12-21",
-      32
+      9
     ]
   ]
 }
