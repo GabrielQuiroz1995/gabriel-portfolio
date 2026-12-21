@@ -1,0 +1,88 @@
+{
+  "start": "2026-11-22",
+  "end": "2026-12-21",
+  "days": 2,
+  "total": 50,
+  "detailed": 42,
+  "sources": [
+    [
+      "linkedin",
+      26
+    ],
+    [
+      "lever",
+      23
+    ],
+    [
+      "trademe",
+      1
+    ]
+  ],
+  "companies": [
+    [
+      "Foodstuffs North Island Limited",
+      24
+    ],
+    [
+      "Global Wave Group",
+      3
+    ],
+    [
+      "Partly",
+      2
+    ],
+    [
+      "ASB Bank",
+      2
+    ],
+    [
+      "Rocket Lab",
+      2
+    ]
+  ],
+  "skills": [
+    [
+      "SQL",
+      11
+    ],
+    [
+      "Python",
+      9
+    ],
+    [
+      "Java",
+      8
+    ],
+    [
+      "AWS",
+      7
+    ],
+    [
+      "Power BI",
+      6
+    ],
+    [
+      "React",
+      5
+    ],
+    [
+      "TypeScript",
+      5
+    ],
+    [
+      ".NET",
+      5
+    ]
+  ],
+  "partial": true,
+  "daily": [
+    [
+      "2026-12-16",
+      19
+    ],
+    [
+      "2026-12-21",
+      31
+    ]
+  ]
+}
