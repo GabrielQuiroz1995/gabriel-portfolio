@@ -1,13 +1,13 @@
 {
-  "start": "2026-11-25",
-  "end": "2026-12-24",
-  "days": 5,
-  "total": 74,
-  "detailed": 71,
+  "start": "2026-11-26",
+  "end": "2026-12-25",
+  "days": 6,
+  "total": 91,
+  "detailed": 88,
   "sources": [
     [
       "linkedin",
-      73
+      90
     ],
     [
       "trademe",
@@ -17,57 +17,57 @@
   "companies": [
     [
       "Rocket Lab",
-      6
-    ],
-    [
-      "Alignerr",
-      5
+      9
     ],
     [
       "Canonical",
-      5
+      8
     ],
     [
-      "Datacom",
-      3
+      "Alignerr",
+      6
     ],
     [
-      "Global Wave Group",
+      "The Warehouse Group",
+      4
+    ],
+    [
+      "Partly",
       3
     ]
   ],
   "skills": [
     [
       "Python",
-      25
+      32
     ],
     [
       "SQL",
-      25
+      29
+    ],
+    [
+      "Azure",
+      15
     ],
     [
       "AWS",
       14
     ],
     [
-      "Azure",
-      13
+      "TypeScript",
+      12
     ],
     [
       "Java",
-      10
-    ],
-    [
-      "TypeScript",
-      10
+      11
     ],
     [
       "Docker",
-      9
+      10
     ],
     [
-      "React",
-      8
+      "Kubernetes",
+      10
     ]
   ],
   "partial": true,
@@ -91,6 +91,10 @@
     [
       "2026-12-24",
       21
+    ],
+    [
+      "2026-12-25",
+      17
     ]
   ]
 }
