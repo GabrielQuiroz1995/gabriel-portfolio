@@ -1,13 +1,13 @@
 {
-  "start": "2026-11-27",
-  "end": "2026-12-26",
-  "days": 7,
-  "total": 101,
-  "detailed": 98,
+  "start": "2026-11-28",
+  "end": "2026-12-27",
+  "days": 8,
+  "total": 110,
+  "detailed": 107,
   "sources": [
     [
       "linkedin",
-      100
+      109
     ],
     [
       "trademe",
@@ -17,7 +17,7 @@
   "companies": [
     [
       "Rocket Lab",
-      10
+      12
     ],
     [
       "Canonical",
@@ -28,46 +28,46 @@
       7
     ],
     [
-      "The Warehouse Group",
+      "Partly",
       4
     ],
     [
-      "Partly",
-      3
+      "The Warehouse Group",
+      4
     ]
   ],
   "skills": [
     [
       "Python",
-      37
+      41
     ],
     [
       "SQL",
-      31
-    ],
-    [
-      "Azure",
-      16
+      33
     ],
     [
       "AWS",
+      17
+    ],
+    [
+      "Azure",
+      17
+    ],
+    [
+      "TypeScript",
       15
     ],
     [
       "Java",
-      13
-    ],
-    [
-      "TypeScript",
-      12
-    ],
-    [
-      "JavaScript",
-      11
+      14
     ],
     [
       "Docker",
-      10
+      12
+    ],
+    [
+      "Kubernetes",
+      12
     ]
   ],
   "partial": true,
@@ -99,6 +99,10 @@
     [
       "2026-12-26",
       11
+    ],
+    [
+      "2026-12-27",
+      10
     ]
   ]
 }
