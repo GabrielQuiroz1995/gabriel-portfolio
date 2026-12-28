@@ -1,13 +1,13 @@
 {
-  "start": "2026-11-29",
-  "end": "2026-12-28",
-  "days": 9,
-  "total": 112,
-  "detailed": 109,
+  "start": "2026-11-30",
+  "end": "2026-12-29",
+  "days": 10,
+  "total": 123,
+  "detailed": 120,
   "sources": [
     [
       "linkedin",
-      111
+      122
     ],
     [
       "trademe",
@@ -20,33 +20,37 @@
       12
     ],
     [
+      "Alignerr",
+      8
+    ],
+    [
       "Canonical",
       8
     ],
     [
-      "Alignerr",
-      7
+      "EY",
+      6
     ],
     [
       "Partly",
-      4
-    ],
-    [
-      "The Warehouse Group",
       4
     ]
   ],
   "skills": [
     [
       "Python",
-      41
+      44
     ],
     [
       "SQL",
-      33
+      34
     ],
     [
       "AWS",
+      19
+    ],
+    [
+      "TypeScript",
       17
     ],
     [
@@ -54,19 +58,15 @@
       17
     ],
     [
-      "TypeScript",
-      15
-    ],
-    [
       "Java",
       14
     ],
     [
-      "Docker",
-      12
+      "JavaScript",
+      13
     ],
     [
-      "Kubernetes",
+      "Docker",
       12
     ]
   ],
@@ -107,6 +107,10 @@
     [
       "2026-12-28",
       2
+    ],
+    [
+      "2026-12-29",
+      12
     ]
   ]
 }
