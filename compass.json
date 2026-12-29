@@ -1,13 +1,13 @@
 {
-  "start": "2026-11-30",
-  "end": "2026-12-29",
-  "days": 10,
-  "total": 123,
-  "detailed": 120,
+  "start": "2026-12-01",
+  "end": "2026-12-30",
+  "days": 11,
+  "total": 134,
+  "detailed": 131,
   "sources": [
     [
       "linkedin",
-      122
+      133
     ],
     [
       "trademe",
@@ -17,7 +17,7 @@
   "companies": [
     [
       "Rocket Lab",
-      12
+      13
     ],
     [
       "Alignerr",
@@ -33,17 +33,17 @@
     ],
     [
       "Partly",
-      4
+      5
     ]
   ],
   "skills": [
     [
       "Python",
-      44
+      47
     ],
     [
       "SQL",
-      34
+      35
     ],
     [
       "AWS",
@@ -51,7 +51,7 @@
     ],
     [
       "TypeScript",
-      17
+      18
     ],
     [
       "Azure",
@@ -59,15 +59,15 @@
     ],
     [
       "Java",
-      14
-    ],
-    [
-      "JavaScript",
-      13
+      15
     ],
     [
       "Docker",
-      12
+      13
+    ],
+    [
+      "Kubernetes",
+      13
     ]
   ],
   "partial": true,
@@ -111,6 +111,10 @@
     [
       "2026-12-29",
       12
+    ],
+    [
+      "2026-12-30",
+      11
     ]
   ]
 }
