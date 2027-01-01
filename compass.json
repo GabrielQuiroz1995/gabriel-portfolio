@@ -1,13 +1,13 @@
 {
-  "start": "2026-12-03",
-  "end": "2027-01-01",
-  "days": 13,
-  "total": 153,
-  "detailed": 132,
+  "start": "2026-12-04",
+  "end": "2027-01-02",
+  "days": 14,
+  "total": 169,
+  "detailed": 139,
   "sources": [
     [
       "linkedin",
-      152
+      168
     ],
     [
       "trademe",
@@ -17,45 +17,45 @@
   "companies": [
     [
       "Rocket Lab",
-      14
+      16
     ],
     [
       "Alignerr",
-      9
+      10
+    ],
+    [
+      "Datacom",
+      8
+    ],
+    [
+      "EY",
+      8
     ],
     [
       "Canonical",
       8
-    ],
-    [
-      "ASB Bank",
-      7
-    ],
-    [
-      "EY",
-      7
     ]
   ],
   "skills": [
     [
       "Python",
-      48
+      51
     ],
     [
       "SQL",
-      35
+      38
     ],
     [
       "AWS",
-      20
+      21
     ],
     [
       "TypeScript",
-      19
+      20
     ],
     [
       "Azure",
-      17
+      19
     ],
     [
       "Java",
@@ -63,7 +63,7 @@
     ],
     [
       "JavaScript",
-      14
+      16
     ],
     [
       "Docker",
@@ -123,6 +123,10 @@
     [
       "2027-01-01",
       11
+    ],
+    [
+      "2027-01-02",
+      16
     ]
   ]
 }
